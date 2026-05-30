@@ -1,0 +1,17 @@
+.create-an-account {
+    display: flex;
+    flex-direction: column;
+    
+    max-height: 590px;
+    max-width: 570px;
+}
+.name {
+height: 38px;
+width: 245px;
+}
+
+.registration-menu {
+    display: flex;
+    flex-direction: column;
+}
+    
